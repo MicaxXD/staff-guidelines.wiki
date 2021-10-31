@@ -1,5 +1,5 @@
 #  **Requirements**
-* ### You must be in our Discord Server in order to apply(join [here](https://discord.gg/5YE6VvaT))
+* ### You must be in our Discord Server in order to apply. If you are not join [here](https://discord.gg/5YE6VvaT)
 * ### You must be at least 14 years old.
 * ### You must have a solid quality of microphone.
 * ### You should be able to speak competent English.
