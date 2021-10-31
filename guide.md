@@ -12,6 +12,5 @@
 #  **FAQs**
 1. ## How do I link my account?
 2. ### Join our Discord Server [here](https://discord.gg/5YE6VvaT)
-3. ### Type the following command in #bot_commands channel:
-### ➥ `$minecraft link <your ingame name>`
-4. ### Paste the given code into ingame chat.
+3. ### Type `!link` in #bot_commands channel
+4. ### You should get something similar to this:![](https://proxy.spigotmc.org/ea1cc55ef7784caabce237c5633284c699be7b96?url=https%3A%2F%2Fmedia.discordapp.net%2Fattachments%2F569510247123910656%2F571453180056174619%2FBotIm.png)
