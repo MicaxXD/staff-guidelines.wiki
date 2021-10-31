@@ -5,4 +5,4 @@
 ### You need at least 10 hours of playtime. (Check your playtime using » `/playtime` command ingame)
 ### You must be able to dedicate at least one hour per day to the server.
 ### You must have ability to recording high quality videos(min: 720p) and the ability to upload them to [YouTube](https://www.youtube.com/).
-### Your [Discord](https://discord.com/) account need to be linked with your Minecraft account.
+### Your [Discord](https://discord.com/) account needs to be linked with your Minecraft account.
