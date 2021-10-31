@@ -10,8 +10,8 @@
 * ### Your [Discord](https://discord.com/) account needs to be linked with your Minecraft account.
 
 #  **FAQs**
-## How do I link my account?
-### Join our Discord Server [here](https://discord.gg/5YE6VvaT)
-### Type the following command in #bot_commands channel:
+1. ## How do I link my account?
+2. ### Join our Discord Server [here](https://discord.gg/5YE6VvaT)
+3. ### Type the following command in #bot_commands channel:
 ### ➥ `/minecraft link <your ingame name>`
-### Paste the given code ingame chat.
+4. ### Paste the given code ingame chat.
