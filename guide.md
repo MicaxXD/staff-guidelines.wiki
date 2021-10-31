@@ -13,5 +13,5 @@
 1. ## How do I link my account?
 2. ### Join our Discord Server [here](https://discord.gg/5YE6VvaT)
 3. ### Type the following command in #bot_commands channel:
-### ➥ `/minecraft link <your ingame name>`
-4. ### Paste the given code ingame chat.
+### ➥ `$minecraft link <your ingame name>`
+4. ### Paste the given code into ingame chat.
