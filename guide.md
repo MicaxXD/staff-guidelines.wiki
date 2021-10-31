@@ -3,7 +3,8 @@
 * ### You must be at least 14 years old.
 * ### You must have a solid quality of microphone.
 * ### You should be able to speak competent English.
-* ### You need at least 5 hours of playtime. (Check your playtime using » `/playtime` command ingame)
+* ### You need at least 5 hours of playtime. 
+(Check your playtime using » `/playtime` command ingame)
 * ### You must be able to dedicate at least one hour per day to the server.
 * ### You must have ability to record high quality videos(x 720p) and the ability to upload them to [YouTube](https://www.youtube.com/).
 * ### Your [Discord](https://discord.com/) account needs to be linked with your Minecraft account.
