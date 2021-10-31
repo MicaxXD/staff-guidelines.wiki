@@ -18,4 +18,4 @@
 
 ## How can I know if applications are opened or not?
 * ### Make sure you joined our Discord Server. If you did not join [here](https://discord.gg/5YE6VvaT), now just keep an eye on #annoucements and you should be notified when they're up.
-* **BE PATIENT!
+**BE PATIENT! DO NOT PING STAFF TO OPEN APPLICATIONS, YOU'LL BE AUTOMATICALLY DENIED NEXT TIME YOU APPLY!**
