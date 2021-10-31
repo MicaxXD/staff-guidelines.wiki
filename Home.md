@@ -14,6 +14,4 @@
 1. ### Firstly make sure your DMs are opened.
 2. ### Join our Discord Server [here.](https://discord.gg/5YE6VvaT)
 3. ### Type `!link` in #bot_commands channel.
-4. ### You should get DM from a bot.
-5. ### Follow the bot instructions.
-6. ### Done!
+4. ### You should get DM from a bot, follow the bot's instructions and your account should be linked by now.
