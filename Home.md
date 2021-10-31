@@ -10,7 +10,8 @@
 * ### Your [Discord](https://discord.com/) account needs to be linked with your Minecraft account.
 
 #  **FAQs**
-1. ## How do I link my account?
+## How do I link my account?
+1. ### Firstly make sure your DMs are opened.
 2. ### Join our Discord Server [here](https://discord.gg/5YE6VvaT)
 3. ### Type `!link` in #bot_commands channel
 4. ### You should get something similar to this:
