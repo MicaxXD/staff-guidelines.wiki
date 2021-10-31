@@ -15,3 +15,6 @@
 2. ### Join our Discord Server [here.](https://discord.gg/5YE6VvaT)
 3. ### Type `!link` in #bot_commands channel.
 4. ### You should get DM from a bot, follow the bot's instructions and your account should be linked by now.
+
+## How do I know the status of applications? Are they up or not?
+* ### Make sure you joined our Discord Server. If you did not join [here.](https://discord.gg/5YE6VvaT), now just keep an eye on #annoucements!
