@@ -1,5 +1,5 @@
 #  **Requirements**
-# Before applying, please make sure you are fulfilling the following requirements ➤
+# Before applying, please make sure you are fulfilling the following requirements**:**
 * ### You must be at least 14 years old.
 * ### You must have a solid quality of microphone.
 * ### You should be able to speak competent English.
