@@ -1,5 +1,6 @@
 #  **Requirements**
-# Before applying, please make sure you are fulfilling the following requirements for the rank.* ### You must be at least 14 years old.
+# Before applying, please make sure you are fulfilling the following requirements for the rank. 
+* ### You must be at least 14 years old.
 * ### You must have a solid quality of microphone.
 * ### You should be able to speak competent English.
 * ### You need at least 5 hours of playtime. (Check your playtime using » `/playtime` command ingame)
