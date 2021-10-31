@@ -14,3 +14,4 @@
 2. ### Join our Discord Server [here](https://discord.gg/5YE6VvaT)
 3. ### Type `!link` in #bot_commands channel
 4. ### You should get something similar to this:
+![example](file:///C:/Users/user/Downloads/example.png)
